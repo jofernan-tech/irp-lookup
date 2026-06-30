@@ -1,0 +1,12 @@
+{
+  "name": "irp-lookup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:sheet": "node scripts/check-sheet-access.mjs"
+  },
+  "dependencies": {
+    "googleapis": "^140.0.1"
+  }
+}
